@@ -1,0 +1,9 @@
+[
+  "test_my_module.py::test_square_gives_correct_value",
+  "test_my_module1.py::test_square_gives_correct_value",
+  "test_my_module2.py::test_square_gives_correct_value",
+  "test_my_module_again.py::test_square_return_int",
+  "test_my_module_again2.py::test_square_return_int[2]",
+  "test_my_module_again2.py::test_square_return_int[3]",
+  "test_my_module_again2.py::test_square_return_int[4]"
+]
